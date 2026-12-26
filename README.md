@@ -88,7 +88,8 @@ To control an electrical device remotely through a cloud platform using MQTT com
 
 
 # Observation
-<img width="540" height="720" alt="image" src="https://github.com/user-attachments/assets/6c4087bc-ded8-4525-b468-b890e2da952e" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/5801164c-704d-4d0a-905f-39374f61400a" />
+
 
 
 # Result
